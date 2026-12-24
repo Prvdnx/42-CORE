@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- edit.xml — the 5 contact fields + save/delete/chat/call buttons -->
+<!-- ScrollView so the form still fits in landscape mode (subject rule) -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<LinearLayout
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout android:id="@+id/header_bar" android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical">
+        <TextView android:id="@+id/back" android:text="@string/back"
+            android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:gravity="center" android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="12dp" android:paddingEnd="16dp"/>
+        <TextView android:id="@+id/header"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:textSize="20sp"
+            android:textStyle="bold" android:textColor="#FFFFFF"
+            android:gravity="center_vertical"/>
+        <TextView android:id="@+id/menu" android:text="@string/menu"
+            android:contentDescription="@string/themes"
+            android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:gravity="center" android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp" android:paddingEnd="16dp"/>
+    </LinearLayout>
+    <!-- Two-column details form: a bold label beside each field (GridLayout,
+         no AndroidX). labelFor keeps the fields accessible once the hints go. -->
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:columnCount="2" android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginEnd="12dp" android:text="@string/hint_name" android:textStyle="bold" android:labelFor="@+id/name"/>
+        <EditText android:id="@+id/name" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:inputType="textPersonName" android:importantForAutofill="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginEnd="12dp" android:text="@string/hint_phone" android:textStyle="bold" android:labelFor="@+id/phone"/>
+        <EditText android:id="@+id/phone" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:inputType="phone" android:importantForAutofill="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginEnd="12dp" android:text="@string/hint_email" android:textStyle="bold" android:labelFor="@+id/email"/>
+        <EditText android:id="@+id/email" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:inputType="textEmailAddress" android:importantForAutofill="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginEnd="12dp" android:text="@string/hint_address" android:textStyle="bold" android:labelFor="@+id/address"/>
+        <EditText android:id="@+id/address" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:inputType="textPostalAddress" android:importantForAutofill="no"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_vertical" android:layout_marginEnd="12dp" android:text="@string/hint_birthday" android:textStyle="bold" android:labelFor="@+id/birthday"/>
+        <EditText android:id="@+id/birthday" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_columnWeight="1" android:inputType="text" android:importantForAutofill="no"/>
+    </GridLayout>
+    <Button android:id="@+id/save" android:text="@string/save"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/chat" android:text="@string/chat"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/call" android:text="@string/call"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/delete" android:text="@string/delete"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:visibility="gone"/>
+</LinearLayout>
+</ScrollView>

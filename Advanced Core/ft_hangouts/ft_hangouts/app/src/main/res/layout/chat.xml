@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- chat.xml — header + history + input row -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout android:id="@+id/header_bar" android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:gravity="center_vertical">
+        <TextView android:id="@+id/back" android:text="@string/back"
+            android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:gravity="center" android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="12dp" android:paddingEnd="16dp"/>
+        <TextView android:id="@+id/header"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:textSize="20sp"
+            android:textStyle="bold" android:textColor="#FFFFFF"
+            android:gravity="center_vertical"/>
+        <TextView android:id="@+id/menu" android:text="@string/menu"
+            android:contentDescription="@string/themes"
+            android:layout_width="wrap_content" android:layout_height="match_parent"
+            android:gravity="center" android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp" android:paddingEnd="16dp"/>
+    </LinearLayout>
+    <ListView android:id="@+id/history"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:stackFromBottom="true"/>
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:id="@+id/input" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_height="wrap_content"
+            android:hint="@string/hint_message"
+            android:inputType="textCapSentences"
+            android:importantForAutofill="no"/>
+        <Button android:id="@+id/send" android:text="@string/send"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

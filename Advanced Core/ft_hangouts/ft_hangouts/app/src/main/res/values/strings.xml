@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings.xml — English (default) -->
+<resources>
+    <string name="app_name">ft_hangouts</string>
+    <string name="add">add contact</string>
+    <string name="new_contact_title">new contact</string>
+    <string name="hint_name">name</string>
+    <string name="hint_phone">phone</string>
+    <string name="hint_email">email</string>
+    <string name="hint_address">address</string>
+    <string name="hint_birthday">birthday</string>
+    <string name="hint_message">message</string>
+    <string name="save">save</string>
+    <string name="back">‹ back</string>
+    <string name="menu">⋮</string>
+    <string name="chat">chat</string>
+    <string name="call">call</string>
+    <string name="delete">delete</string>
+    <string name="delete_confirm_title">delete contact?</string>
+    <string name="delete_confirm_message">The conversation will also be deleted.</string>
+    <string name="send">send</string>
+    <string name="name_phone_required">name and phone are required</string>
+    <string name="save_first">save the contact first, then open the chat</string>
+    <string name="send_failed">could not send SMS (no SIM?)</string>
+    <string name="new_contact">new contact created: %1$s</string>
+    <string name="background_toast">last backgrounded at %1$s (%2$d s ago)</string>
+    <string name="color_red">red</string>
+    <string name="color_green">green</string>
+    <string name="color_blue">blue</string>
+    <string name="color_pink">pink</string>
+    <string name="color_orange">orange</string>
+    <string name="themes">Themes</string>
+</resources>

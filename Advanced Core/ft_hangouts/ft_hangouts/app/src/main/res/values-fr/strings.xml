@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- strings-fr.xml — French (system language switch flips the whole app) -->
+<resources>
+    <string name="app_name">ft_hangouts</string>
+    <string name="add">ajouter contact</string>
+    <string name="new_contact_title">nouveau contact</string>
+    <string name="hint_name">nom</string>
+    <string name="hint_phone">téléphone</string>
+    <string name="hint_email">email</string>
+    <string name="hint_address">adresse</string>
+    <string name="hint_birthday">anniversaire</string>
+    <string name="hint_message">message</string>
+    <string name="save">enregistrer</string>
+    <string name="back">‹ retour</string>
+    <string name="menu">⋮</string>
+    <string name="chat">discuter</string>
+    <string name="call">appeler</string>
+    <string name="delete">supprimer</string>
+    <string name="delete_confirm_title">supprimer le contact ?</string>
+    <string name="delete_confirm_message">La conversation sera également supprimée.</string>
+    <string name="send">envoyer</string>
+    <string name="name_phone_required">nom et téléphone requis</string>
+    <string name="save_first">enregistrez le contact d\'abord, puis ouvrez la discussion</string>
+    <string name="send_failed">envoi impossible (pas de SIM ?)</string>
+    <string name="new_contact">nouveau contact : %1$s</string>
+    <string name="background_toast">dernière mise en arrière-plan à %1$s (il y a %2$d s)</string>
+    <string name="color_red">rouge</string>
+    <string name="color_green">vert</string>
+    <string name="color_blue">bleu</string>
+    <string name="color_pink">rose</string>
+    <string name="color_orange">orange</string>
+    <string name="themes">Thèmes</string>
+</resources>

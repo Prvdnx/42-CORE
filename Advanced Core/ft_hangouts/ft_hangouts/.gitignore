@@ -1,0 +1,15 @@
+# Android / Gradle — commit the wrapper, ignore outputs & local config
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/captures
+*.hprof
+
+# Keep these (do NOT ignore):
+#   gradlew, gradle/wrapper/gradle-wrapper.jar, gradle/wrapper/gradle-wrapper.properties
+#   build.gradle.kts, settings.gradle.kts, gradle.properties, run.sh
